@@ -4,6 +4,10 @@
 
 <h1 align="center">Rokket GSD</h1>
 
+I'm retiring Rokket GSD. I don't use GSD Pi any more, so I won't be keeping the extension up to date.
+
+Thanks to everyone who gave it a go and sent me feedback. If you'd like to keep it going, feel free to fork it. You can still download [v0.3.113](https://github.com/Kile-Thomson/Rokket-GSD/releases/tag/v0.3.113).
+
 <h3 align="center">GSD Pi Premium GUI — AI Coding Agent with Chat, Multi-Model, Voice &amp; Workflow Automation</h3>
 
 <p align="center">
@@ -18,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.3.109-blue" alt="Version" />
+  <img src="https://img.shields.io/badge/version-0.3.113-blue" alt="Version" />
   <img src="https://img.shields.io/badge/VS%20Code-1.94%2B-blue" alt="VS Code" />
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License" />
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="Platform" />
@@ -31,8 +35,6 @@
 <img alt="RokketGSD" src="https://github.com/user-attachments/assets/e68aea08-cb2c-415f-ad2e-dbad08d39dbc" style="max-width:100%;"/>
 
 Rokket GSD turns the [GSD Pi](https://github.com/OpenGSD/gsd-pi) CLI into a native VS Code experience. Streaming responses, 40+ tool visualizations, Telegram relay with voice transcription, parallel worker dashboards, model controls, four built-in themes, and deep workflow integration. Everything runs inside your editor.
-
-> **GSD V2 users:** This extension remains fully compatible with GSD V2. However, primary development now targets [GSD Pi](https://github.com/OpenGSD/gsd-pi) (OpenGSD), the community fork.
 
 The extension spawns GSD as a child process over JSON-RPC (`gsd --mode rpc`), giving the agent full access to your workspace, tools, and configured providers while you get a proper UI on top.
 

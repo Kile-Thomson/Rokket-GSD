@@ -1,28 +1,6 @@
 # Contributing to Rokket GSD
 
-Thanks for your interest in contributing to Rokket GSD!
-
-## Reporting Bugs
-
-Open an [issue](https://github.com/Kile-Thomson/Rokket-GSD/issues/new?template=bug_report.md) with:
-
-- Your OS and VS Code version
-- The `gsd-pi` version (`gsd --version`)
-- Steps to reproduce
-- What you expected vs what happened
-- Any relevant console output (Help > Toggle Developer Tools)
-
-## Feature Requests
-
-Open an [issue](https://github.com/Kile-Thomson/Rokket-GSD/issues/new?template=feature_request.md) describing the feature and why it would be useful.
-
-## Pull Requests
-
-1. Fork the repo and create a branch from `main`
-2. `npm install` and `npm run build` to verify the build works
-3. Make your changes
-4. Run `npm test` and ensure all tests pass
-5. Open a PR with a clear description of the change
+I've stopped taking issues and pull requests. If you'd like to keep working on Rokket GSD, fork the repo and follow the setup below.
 
 ### Development Setup
 
@@ -196,7 +174,7 @@ For the full list of 24 RPC methods and 22 event types, see the [RPC Protocol se
 
 - TypeScript throughout, no `any` unless unavoidable
 - No frameworks in the webview (vanilla DOM)
-- Run `npm run lint` before submitting
+- Run `npm run lint` to check your changes.
 
 ## License
 
